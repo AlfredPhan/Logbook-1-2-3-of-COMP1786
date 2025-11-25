@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Liverpool Gallery</string>
+    <string name="title_image_viewer">Liverpool FC Gallery</string>
+    <string name="btn_previous">Previous</string>
+    <string name="btn_next">Next</string>
+    <string name="image_counter">Image %1$d of %2$d</string>
+    <string name="image_description">Liverpool FC gallery image</string>
+    <string name="toast_first_image">This is the first image</string>
+    <string name="toast_last_image">This is the last image</string>
+</resources>

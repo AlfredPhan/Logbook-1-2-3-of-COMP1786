@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Contact Manager</string>
+    <string name="title_contacts">My Contacts</string>
+    <string name="hint_name">Enter name</string>
+    <string name="hint_phone">Enter phone number</string>
+    <string name="hint_email">Enter email</string>
+    <string name="btn_save">Save Contact</string>
+    <string name="btn_update">Update Contact</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_choose_avatar">Choose Avatar</string>
+    <string name="label_name">Name:</string>
+    <string name="label_phone">Phone:</string>
+    <string name="label_email">Email:</string>
+    <string name="empty_contacts">No contacts yet. Add your first contact!</string>
+    <string name="toast_saved">Contact saved successfully</string>
+    <string name="toast_updated">Contact updated successfully</string>
+    <string name="toast_deleted">Contact deleted successfully</string>
+    <string name="toast_error">Please fill in all fields</string>
+    <string name="dialog_title_avatar">Select Avatar</string>
+    <string name="contact_description">Contact profile picture</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="error_name_too_short">Name must be at least 2 characters</string>
+    <string name="error_name_invalid">Name can only contain letters and spaces</string>
+    <string name="error_phone_required">Phone number is required</string>
+    <string name="error_phone_invalid">Invalid phone number format (10-15 digits)</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_email_invalid">Invalid email format</string>
+    <string name="error_fix_errors">Please fix the errors above</string>
+
+</resources>
